@@ -11,3 +11,8 @@ The package is currently organized around the `mkGeneralGlmerDevfun` function, w
 where
 
 ![mmdef](https://github.com/stevencarlislewalker/lme4ord/wiki/tex/mmdef.png)
+
+In addition, there are other higher level functions for fitting specific kinds of models.  Currently those available include:
+
+1. `glmerc`:  Generalized linear mixed model with custom covariance over grouping factor levels
+2. `glmerf`:  Generalized linear mixed model with factor loadings
