@@ -4,7 +4,7 @@ The idea behind `lme4ord` is to provide a flexible platform (and maybe one day a
 2. Models with phylogenetic correlations
 3. Models with spatial correlations
 
-The package is currently organized around the `mkGeneralGlmerDevfun` function.
+The package is currently organized around the `mkGeneralGlmerDevfun` function, which allows one to fit a generalized linear mixed model by directly specifying the components of the linear predictor:
 
 ![mmeqn](https://github.com/stevencarlislewalker/lme4ord/wiki/tex/mmeqn.png)
 
