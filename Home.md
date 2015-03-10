@@ -5,3 +5,5 @@ The idea behind `lme4ord` is to provide a flexible platform (and maybe one day a
 3. Models with spatial correlations
 
 The package is currently organized around the `mkGeneralGlmerDevfun` function.
+
+![mmeqn](tex/mmeqn.jpg)
