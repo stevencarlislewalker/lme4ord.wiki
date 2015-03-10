@@ -6,4 +6,4 @@ The idea behind `lme4ord` is to provide a flexible platform (and maybe one day a
 
 The package is currently organized around the `mkGeneralGlmerDevfun` function.
 
-![mmeqn](https://github.com/github/training-kit/blob/master/tex/mmeqn.png)
+![mmeqn](https://github.com/stevencarlislewalker/lme4ord/wiki/tex/mmeqn.png)
