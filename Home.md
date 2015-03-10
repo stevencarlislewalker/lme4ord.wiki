@@ -6,4 +6,4 @@ The idea behind `lme4ord` is to provide a flexible platform (and maybe one day a
 
 The package is currently organized around the `mkGeneralGlmerDevfun` function.
 
-<img src="http://bit.ly/1EyhF8a" align="center" border="0" alt="\int \sin \frac{1}{x} dx" width="86" height="46" />
+<img src="http://www.sciweavers.org/tex2img.php?eq=\int%20\sin%20\frac{1}{x}%20dx&bc=White&fc=Black&im=jpg&fs=12&ff=arev" align="center" border="0" alt="\int \sin \frac{1}{x} dx" width="86" height="46" />
