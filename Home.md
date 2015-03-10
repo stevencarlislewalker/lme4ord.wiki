@@ -5,3 +5,5 @@ The idea behind `lme4ord` is to provide a flexible platform (and maybe one day a
 3. Models with spatial correlations
 
 The package is currently organized around the `mkGeneralGlmerDevfun` function.
+
+<img src="http://www.sciweavers.org/tex2img.php?eq=%5Cint%5Csin%5Cfrac%7B1%7D%7B2%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="\int\sin\frac{1}{2}" width="60" height="46" />
