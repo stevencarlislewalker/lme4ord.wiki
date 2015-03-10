@@ -7,3 +7,7 @@ The idea behind `lme4ord` is to provide a flexible platform (and maybe one day a
 The package is currently organized around the `mkGeneralGlmerDevfun` function.
 
 ![mmeqn](https://github.com/stevencarlislewalker/lme4ord/wiki/tex/mmeqn.png)
+
+where
+
+![mmdef](https://github.com/stevencarlislewalker/lme4ord/wiki/tex/mmdef.png)
