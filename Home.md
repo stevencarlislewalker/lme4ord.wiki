@@ -12,7 +12,7 @@ where
 
 ![mmdef](https://github.com/stevencarlislewalker/lme4ord/wiki/tex/mmdef.png)
 
-More detail about the structure we have in mind is given [here](github.com/stevencarlislewalker/lme4ord/wiki/Home).
+More detail about the structure we have in mind is given [here](https://github.com/stevencarlislewalker/lme4ord/wiki/Generalized-random-effects-terms).
 
 In addition, there are other higher level functions for fitting specific kinds of models.  Currently those available include:
 
