@@ -73,7 +73,7 @@ And the really nice thing is we can update it by just passing the
 three unique species scores, which are repeated throughout the
 matrix.
 ```{r}
-as.matrix(update(t(Z), rnorm(3)))
+as.matrix(update(t(Z), rnorm(2)))
 image(Z)
 ```
 

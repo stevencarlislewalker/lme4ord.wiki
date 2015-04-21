@@ -46,13 +46,13 @@ values.
 ##  2 repeated values
 ## 
 ## repeated values:
-## [1] -0.05296853 -1.13193642
+## [1] 0.91904266 0.02341983
 ## 
 ## row, column, and value indices (with associated values):
-##   rowInds colInds valInds        vals
-## 1       0       0       1 -0.05296853
-## 2       1       0       2 -1.13193642
-## 3       2       1       2 -1.13193642
+##   rowInds colInds valInds       vals
+## 1       0       0       1 0.91904266
+## 2       1       0       2 0.02341983
+## 3       2       1       2 0.02341983
 ```
 
 ```r
@@ -62,9 +62,9 @@ as(X, "sparseMatrix")
 ```
 ## 3 x 2 sparse Matrix of class "dgCMatrix"
 ##                           
-## [1,] -0.05296853  .       
-## [2,] -1.13193642  .       
-## [3,]  .          -1.131936
+## [1,] 0.91904266 .         
+## [2,] 0.02341983 .         
+## [3,] .          0.02341983
 ```
 Here we see the difference between repeated sparse matrices and sparse
 matrices, as the former can have fewer unique values than nonzero
@@ -86,16 +86,16 @@ the following example shows.
 ##  2 parameters
 ## 
 ## repeated values:
-## [1] -1.270683  1.062664
+## [1] 0.2130480 0.1366122
 ## 
 ## initial parameters:
-## [1] -0.05296853 -1.13193642
+## [1] 0.91904266 0.02341983
 ## 
 ## row, column, and value indices (with associated values):
 ##   rowInds colInds valInds      vals
-## 1       0       0       1 -1.270683
-## 2       1       0       2  1.062664
-## 3       2       1       2  1.062664
+## 1       0       0       1 0.2130480
+## 2       1       0       2 0.1366122
+## 3       2       1       2 0.1366122
 ```
 
 ```r
@@ -104,10 +104,10 @@ as(Xup, "sparseMatrix")
 
 ```
 ## 3 x 2 sparse Matrix of class "dgCMatrix"
-##                        
-## [1,] -1.270683 .       
-## [2,]  1.062664 .       
-## [3,]  .        1.062664
+##                         
+## [1,] 0.2130480 .        
+## [2,] 0.1366122 .        
+## [3,] .         0.1366122
 ```
 
 ### Expanding and combining building-block matrices
@@ -138,25 +138,28 @@ as.matrix(t(Z))
 ```
 
 ```
-##           [,1]        [,2]      [,3]      [,4]        [,5]      [,6]
-## [1,] -1.131936 -0.05296853  0.000000 -1.131936 -0.05296853  0.000000
-## [2,]  0.000000  0.00000000 -1.131936  0.000000  0.00000000 -1.131936
-##           [,7]        [,8]      [,9]     [,10]       [,11]     [,12]
-## [1,] -1.131936 -0.05296853  0.000000 -1.131936 -0.05296853  0.000000
-## [2,]  0.000000  0.00000000 -1.131936  0.000000  0.00000000 -1.131936
+##            [,1]      [,2]       [,3]       [,4]      [,5]       [,6]
+## [1,] 0.02341983 0.9190427 0.00000000 0.02341983 0.9190427 0.00000000
+## [2,] 0.00000000 0.0000000 0.02341983 0.00000000 0.0000000 0.02341983
+##            [,7]      [,8]       [,9]      [,10]     [,11]      [,12]
+## [1,] 0.02341983 0.9190427 0.00000000 0.02341983 0.9190427 0.00000000
+## [2,] 0.00000000 0.0000000 0.02341983 0.00000000 0.0000000 0.02341983
 ```
 And the really nice thing is we can update it by just passing the
 three unique species scores, which are repeated throughout the
 matrix.
 
 ```r
-as.matrix(update(t(Z), rnorm(3)))
+as.matrix(update(t(Z), rnorm(2)))
 ```
 
 ```
-## Error in as.matrix(update(t(Z), rnorm(3))): error in evaluating the argument 'x' in selecting a method for function 'as.matrix': Error in update.repSparse(t(Z), rnorm(3)) : 
-##   newPars must have the same length as getInit(object), which in this case is 2
-## Calls: update -> update -> update.repSparse
+##           [,1]     [,2]      [,3]      [,4]     [,5]      [,6]      [,7]
+## [1,] 0.4872379 1.205061 0.0000000 0.4872379 1.205061 0.0000000 0.4872379
+## [2,] 0.0000000 0.000000 0.4872379 0.0000000 0.000000 0.4872379 0.0000000
+##          [,8]      [,9]     [,10]    [,11]     [,12]
+## [1,] 1.205061 0.0000000 0.4872379 1.205061 0.0000000
+## [2,] 0.000000 0.4872379 0.0000000 0.000000 0.4872379
 ```
 
 ```r
