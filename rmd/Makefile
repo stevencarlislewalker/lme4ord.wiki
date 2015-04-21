@@ -4,9 +4,7 @@ SRC := $(SRCext:.Rmd=)
 all: $(SRC).md figure
 
 $(SRC).md: $(SRC).Rmd
-	Rscript -e "library(knitr); knit(\"$(SRC).Rmd\")"
+	Rscript knit.R
 
 figure: $(SRC).md
-	rm -r -f figure/$(SRC)
-	mv rmd/figure/$(SRC) figure/$(SRC)
-	rm -r -f rmd
+	Rscript figure.R

@@ -23,12 +23,6 @@ such machinery.
 
 ### Creating building-block matrices
 
-Building-block matrices are constructed using the `repSparse`
-function, which is very similar to the `sparseMatrix` function in the
-`Matrix` package. The main difference is that (in triplet format)
-`sparseMatrix` takes row indices, column indices, and values, whereas
-`repSparse` takes row indices, column indices, value indices, and
-values.
 
 ```r
 (X <- repSparse(rowInds = 1:3,
@@ -46,68 +40,13 @@ values.
 ##  2 repeated values
 ## 
 ## repeated values:
-## [1] 0.91904266 0.02341983
+## [1]  1.0913167 -0.9174582
 ## 
 ## row, column, and value indices (with associated values):
 ##   rowInds colInds valInds       vals
-## 1       0       0       1 0.91904266
-## 2       1       0       2 0.02341983
-## 3       2       1       2 0.02341983
-```
-
-```r
-as(X, "sparseMatrix")
-```
-
-```
-## 3 x 2 sparse Matrix of class "dgCMatrix"
-##                           
-## [1,] 0.91904266 .         
-## [2,] 0.02341983 .         
-## [3,] .          0.02341983
-```
-Here we see the difference between repeated sparse matrices and sparse
-matrices, as the former can have fewer unique values than nonzero
-values. The first benefit of this approach is that one may update just
-the repeated values, and have all of the non-zero values filled in, as
-the following example shows.
-
-```r
-(Xup <- update(X, rnorm(2)))
-```
-
-```
-## Repeated sparse matrix
-## ----------------------
-## dimensions:
-##  3 rows and 2 columns
-##  3 nonzero values
-##  2 repeated values
-##  2 parameters
-## 
-## repeated values:
-## [1] 0.2130480 0.1366122
-## 
-## initial parameters:
-## [1] 0.91904266 0.02341983
-## 
-## row, column, and value indices (with associated values):
-##   rowInds colInds valInds      vals
-## 1       0       0       1 0.2130480
-## 2       1       0       2 0.1366122
-## 3       2       1       2 0.1366122
-```
-
-```r
-as(Xup, "sparseMatrix")
-```
-
-```
-## 3 x 2 sparse Matrix of class "dgCMatrix"
-##                         
-## [1,] 0.2130480 .        
-## [2,] 0.1366122 .        
-## [3,] .         0.1366122
+## 1       0       0       1  1.0913167
+## 2       1       0       2 -0.9174582
+## 3       2       1       2 -0.9174582
 ```
 
 ### Expanding and combining building-block matrices
@@ -138,12 +77,12 @@ as.matrix(t(Z))
 ```
 
 ```
-##            [,1]      [,2]       [,3]       [,4]      [,5]       [,6]
-## [1,] 0.02341983 0.9190427 0.00000000 0.02341983 0.9190427 0.00000000
-## [2,] 0.00000000 0.0000000 0.02341983 0.00000000 0.0000000 0.02341983
-##            [,7]      [,8]       [,9]      [,10]     [,11]      [,12]
-## [1,] 0.02341983 0.9190427 0.00000000 0.02341983 0.9190427 0.00000000
-## [2,] 0.00000000 0.0000000 0.02341983 0.00000000 0.0000000 0.02341983
+##            [,1]     [,2]       [,3]       [,4]     [,5]       [,6]
+## [1,] -0.9174582 1.091317  0.0000000 -0.9174582 1.091317  0.0000000
+## [2,]  0.0000000 0.000000 -0.9174582  0.0000000 0.000000 -0.9174582
+##            [,7]     [,8]       [,9]      [,10]    [,11]      [,12]
+## [1,] -0.9174582 1.091317  0.0000000 -0.9174582 1.091317  0.0000000
+## [2,]  0.0000000 0.000000 -0.9174582  0.0000000 0.000000 -0.9174582
 ```
 And the really nice thing is we can update it by just passing the
 three unique species scores, which are repeated throughout the
@@ -154,18 +93,18 @@ as.matrix(update(t(Z), rnorm(2)))
 ```
 
 ```
-##           [,1]     [,2]      [,3]      [,4]     [,5]      [,6]      [,7]
-## [1,] 0.4872379 1.205061 0.0000000 0.4872379 1.205061 0.0000000 0.4872379
-## [2,] 0.0000000 0.000000 0.4872379 0.0000000 0.000000 0.4872379 0.0000000
-##          [,8]      [,9]     [,10]    [,11]     [,12]
-## [1,] 1.205061 0.0000000 0.4872379 1.205061 0.0000000
-## [2,] 0.000000 0.4872379 0.0000000 0.000000 0.4872379
+##            [,1]     [,2]       [,3]       [,4]     [,5]       [,6]
+## [1,] -0.4467829 1.007448  0.0000000 -0.4467829 1.007448  0.0000000
+## [2,]  0.0000000 0.000000 -0.4467829  0.0000000 0.000000 -0.4467829
+##            [,7]     [,8]       [,9]      [,10]    [,11]      [,12]
+## [1,] -0.4467829 1.007448  0.0000000 -0.4467829 1.007448  0.0000000
+## [2,]  0.0000000 0.000000 -0.4467829  0.0000000 0.000000 -0.4467829
 ```
 
 ```r
 image(Z)
 ```
 
-![plot of chunk unnamed-chunk-6](rmd/figure/Repeated-sparse-matrices/unnamed-chunk-6-1.png) 
+![plot of chunk unnamed-chunk-5](rmd/figure/Repeated-sparse-matrices/unnamed-chunk-5-1.png) 
 
 #### Kronecker and Khatri-Rao products
