@@ -65,7 +65,7 @@ as(X, "sparseMatrix")
 image(X)
 ```
 
-![plot of chunk unnamed-chunk-2](https://github.com/stevencarlislewalker/lme4ord/wiki/rmd/figure/unnamed-chunk-2-1.png) 
+![plot of chunk unnamed-chunk-2](figure/unnamed-chunk-2-1.png) 
 
 ### Expanding and combining building-block matrices
 
