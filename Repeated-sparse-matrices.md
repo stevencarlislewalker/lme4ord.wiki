@@ -1,2 +1,122 @@
-# Repeated sparse matrices
 
+
+### Introduction
+
+Many contemporary mixed models and latent variable models involve
+large matrices, which at each iteration of an optimization algorithm
+need to (1) have their values updated and (2) be involved in matrix
+algebra.  Fortunately these large matrices have structure that can be
+exploited for developing better fitting algorithms.  The first type of
+structure is that these matrices are constructed by applying a small
+number of simple operations on relatively small building-block
+matrices.  This basis in build-block matrices makes it simpler to
+update mixed model matrices.  The second type of structure is that
+these mixed model matrices are often sparse, in that they contain a
+relatively large number of zeros.  This sparsity allows for more
+efficient matrix operations involved in the fitting proceedure.  There
+is quite alot of machinery in the `Matrix` package for exploiting
+sparcity, and this machinery is used in mixed-model packages such as
+`lme4`, which `lme4ord` is based on.  There is less machinery for
+exploiting the building-block property of mixed-model matrices.  The
+`repSparse` objects in the `lme4ord` package is an attempt to develop
+such machinery.
+
+### Creating building-block matrices
+
+
+```r
+(X <- repSparse(rowInds = 1:3,
+                colInds = rep(1:2, c(2, 1)),
+                valInds = 1:3,
+                vals    = rep(1, 3)))
+```
+
+```
+## Repeated sparse matrix
+## ----------------------
+## dimensions:
+##  3 rows and 2 columns
+##  3 nonzero values
+##  3 repeated values
+## 
+## repeated values:
+## [1] 1 1 1
+## 
+## row, column, and value indices (with associated values):
+##   rowInds colInds valInds vals
+## 1       0       0       1    1
+## 2       1       0       2    1
+## 3       2       1       3    1
+```
+
+```r
+as(X, "sparseMatrix")
+```
+
+```
+## 3 x 2 sparse Matrix of class "dgCMatrix"
+##         
+## [1,] 1 .
+## [2,] 1 .
+## [3,] . 1
+```
+
+```r
+image(X)
+```
+
+![plot of chunk unnamed-chunk-2](rmd/figure/unnamed-chunk-2-1.png) 
+
+### Expanding and combining building-block matrices
+
+#### Binding
+
+#### Repeated binding
+
+#### Expansive subsetting
+
+Begin with the matrix, `X`, of two axis scores (columns) over three
+species (rows).  We then imagine that this matrix of loadings scores
+is expanded over 4 sites, according to the following grouping factor.
+
+```r
+nSites <- 4
+(fac <- factor(letters[rep(sample(nSpecies), nSites)]))
+```
+
+```
+## Error in sample(nSpecies): object 'nSpecies' not found
+```
+We can then expand the axis score matrix over these sites.
+
+```r
+Z <- subset(X, as.integer(fac))
+```
+
+```
+## Error in subset.repSparse(X, as.integer(fac)): object 'fac' not found
+```
+
+```r
+as.matrix(t(Z))
+```
+
+```
+## Error in as.matrix(t(Z)): error in evaluating the argument 'x' in selecting a method for function 'as.matrix': Error in t(Z) : 
+##   error in evaluating the argument 'x' in selecting a method for function 't': Error: object 'Z' not found
+```
+And the really nice thing is we can update it by just passing the
+three unique species scores, which are repeated throughout the
+matrix.
+
+```r
+as.matrix(update(t(Z), rnorm(nSpecies)))
+```
+
+```
+## Error in as.matrix(update(t(Z), rnorm(nSpecies))): error in evaluating the argument 'x' in selecting a method for function 'as.matrix': Error in update(t(Z), rnorm(nSpecies)) : 
+##   error in evaluating the argument 'object' in selecting a method for function 'update': Error in t(Z) : 
+##   error in evaluating the argument 'x' in selecting a method for function 't': Error: object 'Z' not found
+```
+
+#### Kronecker and Khatri-Rao products
