@@ -2,6 +2,8 @@
 
 ### Subscripting
 
+Begin with the following simple example matrix, of two axis scores
+(columns) over three species (rows).
 
 ```r
 nSpecies <- 3
@@ -18,19 +20,42 @@ as.matrix(X, sparse = TRUE)
 ## [2,] 1 .
 ## [3,] . 1
 ```
+We then imagine that this matrix of loadings scores is expanded over 4
+sites, according to the following grouping factor.
+
+```r
+nSites <- 4
+(fac <- factor(letters[rep(sample(nSpecies), nSites)]))
+```
+
+```
+##  [1] b c a b c a b c a b c a
+## Levels: a b c
+```
 
 
 ```r
-nSites <- 9
-fac <- factor(letters[rep(sample(nSpecies), nSites)])
-levels(fac) <- levels(fac)[sample(nSpecies)]
-Z <- subset(X, as.numeric(fac))
-fac
+Z <- subset(X, as.integer(fac))
+as.matrix(       t(Z)                  )
 ```
 
 ```
-##  [1] a b c a b c a b c a b c a b c a b c a b c a b c a b c
-## Levels: c b a
+##      [,1] [,2] [,3] [,4] [,5] [,6] [,7] [,8] [,9] [,10] [,11] [,12]
+## [1,]    1    0    1    1    0    1    1    0    1     1     0     1
+## [2,]    0    1    0    0    1    0    0    1    0     0     1     0
+```
+
+```r
+as.matrix(update(t(Z), rnorm(nSpecies)))
+```
+
+```
+##             [,1]       [,2]      [,3]        [,4]       [,5]      [,6]
+## [1,] -0.01206038  0.0000000 -1.152284 -0.01206038  0.0000000 -1.152284
+## [2,]  0.00000000 -0.6086746  0.000000  0.00000000 -0.6086746  0.000000
+##             [,7]       [,8]      [,9]       [,10]      [,11]     [,12]
+## [1,] -0.01206038  0.0000000 -1.152284 -0.01206038  0.0000000 -1.152284
+## [2,]  0.00000000 -0.6086746  0.000000  0.00000000 -0.6086746  0.000000
 ```
 
 
@@ -38,10 +63,10 @@ fac
 image(t(update(Z, rnorm(nSpecies))))
 ```
 
-![plot of chunk unnamed-chunk-4](https://github.com/stevencarlislewalker/lme4ord/wiki/rmd/figure/unnamed-chunk-4-1.png) 
+![plot of chunk unnamed-chunk-5](https://github.com/stevencarlislewalker/lme4ord/wiki/rmd/figure/unnamed-chunk-5-1.png) 
 
 ```r
 image(t(update(Z, rnorm(nSpecies))))
 ```
 
-![plot of chunk unnamed-chunk-4](https://github.com/stevencarlislewalker/lme4ord/wiki/rmd/figure/unnamed-chunk-4-2.png) 
+![plot of chunk unnamed-chunk-5](https://github.com/stevencarlislewalker/lme4ord/wiki/rmd/figure/unnamed-chunk-5-2.png) 
