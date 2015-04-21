@@ -38,10 +38,10 @@ fac
 image(t(update(Z, rnorm(nSpecies))))
 ```
 
-![plot of chunk unnamed-chunk-4](figure/unnamed-chunk-4-1.png) 
+![plot of chunk unnamed-chunk-4](https://github.com/stevencarlislewalker/lme4ord/wiki/rmd/figure/unnamed-chunk-4-1.png) 
 
 ```r
 image(t(update(Z, rnorm(nSpecies))))
 ```
 
-![plot of chunk unnamed-chunk-4](figure/unnamed-chunk-4-2.png) 
+![plot of chunk unnamed-chunk-4](https://github.com/stevencarlislewalker/lme4ord/wiki/rmd/figure/unnamed-chunk-4-2.png) 
