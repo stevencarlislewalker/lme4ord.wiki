@@ -29,44 +29,34 @@ nSites <- 4
 ```
 
 ```
-##  [1] b c a b c a b c a b c a
+##  [1] a b c a b c a b c a b c
 ## Levels: a b c
 ```
-
+We can then expand the axis score matrix over these sites.
 
 ```r
 Z <- subset(X, as.integer(fac))
-as.matrix(       t(Z)                  )
+as.matrix(t(Z))
 ```
 
 ```
 ##      [,1] [,2] [,3] [,4] [,5] [,6] [,7] [,8] [,9] [,10] [,11] [,12]
-## [1,]    1    0    1    1    0    1    1    0    1     1     0     1
-## [2,]    0    1    0    0    1    0    0    1    0     0     1     0
+## [1,]    1    1    0    1    1    0    1    1    0     1     1     0
+## [2,]    0    0    1    0    0    1    0    0    1     0     0     1
 ```
+And the really nice thing is we can update it by just passing the
+three unique species scores, which are repeated throughout the
+matrix.
 
 ```r
 as.matrix(update(t(Z), rnorm(nSpecies)))
 ```
 
 ```
-##             [,1]       [,2]      [,3]        [,4]       [,5]      [,6]
-## [1,] -0.01206038  0.0000000 -1.152284 -0.01206038  0.0000000 -1.152284
-## [2,]  0.00000000 -0.6086746  0.000000  0.00000000 -0.6086746  0.000000
-##             [,7]       [,8]      [,9]       [,10]      [,11]     [,12]
-## [1,] -0.01206038  0.0000000 -1.152284 -0.01206038  0.0000000 -1.152284
-## [2,]  0.00000000 -0.6086746  0.000000  0.00000000 -0.6086746  0.000000
+##          [,1]     [,2]      [,3]     [,4]     [,5]      [,6]     [,7]
+## [1,] 1.387784 1.176987  0.000000 1.387784 1.176987  0.000000 1.387784
+## [2,] 0.000000 0.000000 -1.073375 0.000000 0.000000 -1.073375 0.000000
+##          [,8]      [,9]    [,10]    [,11]     [,12]
+## [1,] 1.176987  0.000000 1.387784 1.176987  0.000000
+## [2,] 0.000000 -1.073375 0.000000 0.000000 -1.073375
 ```
-
-
-```r
-image(t(update(Z, rnorm(nSpecies))))
-```
-
-![plot of chunk unnamed-chunk-5](https://github.com/stevencarlislewalker/lme4ord/wiki/rmd/figure/unnamed-chunk-5-1.png) 
-
-```r
-image(t(update(Z, rnorm(nSpecies))))
-```
-
-![plot of chunk unnamed-chunk-5](https://github.com/stevencarlislewalker/lme4ord/wiki/rmd/figure/unnamed-chunk-5-2.png) 
