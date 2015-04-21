@@ -1,11 +1,12 @@
-SRC := Repeated-sparse-matrices
+SRCext := $(wildcard *.Rmd)
+SRC := $(SRCext:.Rmd=)
 
-all: $(SRC).md
+all: $(SRC).md figure
 
 $(SRC).md: $(SRC).Rmd
 	Rscript -e "library(knitr); knit(\"$(SRC).Rmd\")"
-	git mv rmd/figure/ figure/
-	rm -r rmd
-	git mv $(SRC).md ../$(SRC).md
 
-
+figure: $(SRC).md
+	rm -r -f figure/
+	mv rmd/figure/ figure/
+	rm -r -f rmd

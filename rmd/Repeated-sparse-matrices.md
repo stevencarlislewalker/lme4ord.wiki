@@ -46,13 +46,13 @@ values.
 ##  2 repeated values
 ## 
 ## repeated values:
-## [1] -1.833613 -1.852744
+## [1] -1.1889389  0.8901134
 ## 
 ## row, column, and value indices (with associated values):
-##   rowInds colInds valInds      vals
-## 1       0       0       1 -1.833613
-## 2       1       0       2 -1.852744
-## 3       2       1       2 -1.852744
+##   rowInds colInds valInds       vals
+## 1       0       0       1 -1.1889389
+## 2       1       0       2  0.8901134
+## 3       2       1       2  0.8901134
 ```
 
 ```r
@@ -61,10 +61,10 @@ as(X, "sparseMatrix")
 
 ```
 ## 3 x 2 sparse Matrix of class "dgCMatrix"
-##                         
-## [1,] -1.833613  .       
-## [2,] -1.852744  .       
-## [3,]  .        -1.852744
+##                          
+## [1,] -1.1889389 .        
+## [2,]  0.8901134 .        
+## [3,]  .         0.8901134
 ```
 Here we see the difference between repeated sparse matrices and sparse
 matrices, as the former can have fewer unique values than nonzero
@@ -86,16 +86,16 @@ the following example shows.
 ##  2 parameters
 ## 
 ## repeated values:
-## [1] -1.2961066  0.3762695
+## [1] -1.14676831  0.02650073
 ## 
 ## initial parameters:
-## [1] -1.833613 -1.852744
+## [1] -1.1889389  0.8901134
 ## 
 ## row, column, and value indices (with associated values):
-##   rowInds colInds valInds       vals
-## 1       0       0       1 -1.2961066
-## 2       1       0       2  0.3762695
-## 3       2       1       2  0.3762695
+##   rowInds colInds valInds        vals
+## 1       0       0       1 -1.14676831
+## 2       1       0       2  0.02650073
+## 3       2       1       2  0.02650073
 ```
 
 ```r
@@ -104,10 +104,10 @@ as(Xup, "sparseMatrix")
 
 ```
 ## 3 x 2 sparse Matrix of class "dgCMatrix"
-##                          
-## [1,] -1.2961066 .        
-## [2,]  0.3762695 .        
-## [3,]  .         0.3762695
+##                            
+## [1,] -1.14676831 .         
+## [2,]  0.02650073 .         
+## [3,]  .          0.02650073
 ```
 
 ### Expanding and combining building-block matrices
@@ -123,30 +123,27 @@ species (rows).  We then imagine that this matrix of loadings scores
 is expanded over 4 sites, according to the following grouping factor.
 
 ```r
-nSites <- 4
-(fac <- factor(letters[rep(sample(nSpecies), nSites)]))
+(fac <- factor(letters[rep(sample(3), 4)]))
 ```
 
 ```
-## Error in sample(nSpecies): object 'nSpecies' not found
+##  [1] c a b c a b c a b c a b
+## Levels: a b c
 ```
 We can then expand the axis score matrix over these sites.
 
 ```r
 Z <- subset(X, as.integer(fac))
-```
-
-```
-## Error in subset.repSparse(X, as.integer(fac)): object 'fac' not found
-```
-
-```r
 as.matrix(t(Z))
 ```
 
 ```
-## Error in as.matrix(t(Z)): error in evaluating the argument 'x' in selecting a method for function 'as.matrix': Error in t(Z) : 
-##   error in evaluating the argument 'x' in selecting a method for function 't': Error: object 'Z' not found
+##           [,1]      [,2]      [,3]      [,4]      [,5]      [,6]      [,7]
+## [1,] 0.0000000 -1.188939 0.8901134 0.0000000 -1.188939 0.8901134 0.0000000
+## [2,] 0.8901134  0.000000 0.0000000 0.8901134  0.000000 0.0000000 0.8901134
+##           [,8]      [,9]     [,10]     [,11]     [,12]
+## [1,] -1.188939 0.8901134 0.0000000 -1.188939 0.8901134
+## [2,]  0.000000 0.0000000 0.8901134  0.000000 0.0000000
 ```
 And the really nice thing is we can update it by just passing the
 three unique species scores, which are repeated throughout the
@@ -157,9 +154,14 @@ as.matrix(update(t(Z), rnorm(nSpecies)))
 ```
 
 ```
-## Error in as.matrix(update(t(Z), rnorm(nSpecies))): error in evaluating the argument 'x' in selecting a method for function 'as.matrix': Error in update(t(Z), rnorm(nSpecies)) : 
-##   error in evaluating the argument 'object' in selecting a method for function 'update': Error in t(Z) : 
-##   error in evaluating the argument 'x' in selecting a method for function 't': Error: object 'Z' not found
+## Error in as.matrix(update(t(Z), rnorm(nSpecies))): error in evaluating the argument 'x' in selecting a method for function 'as.matrix': Error in rnorm(nSpecies) : object 'nSpecies' not found
+## Calls: update -> update -> update.repSparse -> rnorm
 ```
+
+```r
+image(Z)
+```
+
+![plot of chunk unnamed-chunk-6](rmd/figure/unnamed-chunk-6-1.png) 
 
 #### Kronecker and Khatri-Rao products

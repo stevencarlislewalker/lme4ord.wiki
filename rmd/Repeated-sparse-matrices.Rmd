@@ -62,8 +62,7 @@ Begin with the matrix, `X`, of two axis scores (columns) over three
 species (rows).  We then imagine that this matrix of loadings scores
 is expanded over 4 sites, according to the following grouping factor.
 ```{r}
-nSites <- 4
-(fac <- factor(letters[rep(sample(nSpecies), nSites)]))
+(fac <- factor(letters[rep(sample(3), 4)]))
 ```
 We can then expand the axis score matrix over these sites.
 ```{r}
@@ -75,6 +74,7 @@ three unique species scores, which are repeated throughout the
 matrix.
 ```{r}
 as.matrix(update(t(Z), rnorm(nSpecies)))
+image(Z)
 ```
 
 #### Kronecker and Khatri-Rao products
