@@ -1,6 +1,6 @@
 ```{r, echo = FALSE, message = FALSE}
 library(lme4ord)
-figPath <- "rmd/figure/"
+figPath <- "rmd/figure/Repeated-sparse-matrices/"
 opts_chunk$set(fig.path = figPath)
 ```
 
@@ -73,7 +73,7 @@ And the really nice thing is we can update it by just passing the
 three unique species scores, which are repeated throughout the
 matrix.
 ```{r}
-as.matrix(update(t(Z), rnorm(nSpecies)))
+as.matrix(update(t(Z), rnorm(3)))
 image(Z)
 ```
 

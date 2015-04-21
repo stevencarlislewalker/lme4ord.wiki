@@ -7,6 +7,6 @@ $(SRC).md: $(SRC).Rmd
 	Rscript -e "library(knitr); knit(\"$(SRC).Rmd\")"
 
 figure: $(SRC).md
-	rm -r -f figure/
-	mv rmd/figure/ figure/
+	rm -r -f figure/$(SRC)
+	mv rmd/figure/$(SRC) figure/$(SRC)
 	rm -r -f rmd

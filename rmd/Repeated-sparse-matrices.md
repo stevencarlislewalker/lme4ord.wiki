@@ -46,13 +46,13 @@ values.
 ##  2 repeated values
 ## 
 ## repeated values:
-## [1] -1.1889389  0.8901134
+## [1] -0.05296853 -1.13193642
 ## 
 ## row, column, and value indices (with associated values):
-##   rowInds colInds valInds       vals
-## 1       0       0       1 -1.1889389
-## 2       1       0       2  0.8901134
-## 3       2       1       2  0.8901134
+##   rowInds colInds valInds        vals
+## 1       0       0       1 -0.05296853
+## 2       1       0       2 -1.13193642
+## 3       2       1       2 -1.13193642
 ```
 
 ```r
@@ -61,10 +61,10 @@ as(X, "sparseMatrix")
 
 ```
 ## 3 x 2 sparse Matrix of class "dgCMatrix"
-##                          
-## [1,] -1.1889389 .        
-## [2,]  0.8901134 .        
-## [3,]  .         0.8901134
+##                           
+## [1,] -0.05296853  .       
+## [2,] -1.13193642  .       
+## [3,]  .          -1.131936
 ```
 Here we see the difference between repeated sparse matrices and sparse
 matrices, as the former can have fewer unique values than nonzero
@@ -86,16 +86,16 @@ the following example shows.
 ##  2 parameters
 ## 
 ## repeated values:
-## [1] -1.14676831  0.02650073
+## [1] -1.270683  1.062664
 ## 
 ## initial parameters:
-## [1] -1.1889389  0.8901134
+## [1] -0.05296853 -1.13193642
 ## 
 ## row, column, and value indices (with associated values):
-##   rowInds colInds valInds        vals
-## 1       0       0       1 -1.14676831
-## 2       1       0       2  0.02650073
-## 3       2       1       2  0.02650073
+##   rowInds colInds valInds      vals
+## 1       0       0       1 -1.270683
+## 2       1       0       2  1.062664
+## 3       2       1       2  1.062664
 ```
 
 ```r
@@ -104,10 +104,10 @@ as(Xup, "sparseMatrix")
 
 ```
 ## 3 x 2 sparse Matrix of class "dgCMatrix"
-##                            
-## [1,] -1.14676831 .         
-## [2,]  0.02650073 .         
-## [3,]  .          0.02650073
+##                        
+## [1,] -1.270683 .       
+## [2,]  1.062664 .       
+## [3,]  .        1.062664
 ```
 
 ### Expanding and combining building-block matrices
@@ -127,7 +127,7 @@ is expanded over 4 sites, according to the following grouping factor.
 ```
 
 ```
-##  [1] c a b c a b c a b c a b
+##  [1] b a c b a c b a c b a c
 ## Levels: a b c
 ```
 We can then expand the axis score matrix over these sites.
@@ -138,30 +138,31 @@ as.matrix(t(Z))
 ```
 
 ```
-##           [,1]      [,2]      [,3]      [,4]      [,5]      [,6]      [,7]
-## [1,] 0.0000000 -1.188939 0.8901134 0.0000000 -1.188939 0.8901134 0.0000000
-## [2,] 0.8901134  0.000000 0.0000000 0.8901134  0.000000 0.0000000 0.8901134
-##           [,8]      [,9]     [,10]     [,11]     [,12]
-## [1,] -1.188939 0.8901134 0.0000000 -1.188939 0.8901134
-## [2,]  0.000000 0.0000000 0.8901134  0.000000 0.0000000
+##           [,1]        [,2]      [,3]      [,4]        [,5]      [,6]
+## [1,] -1.131936 -0.05296853  0.000000 -1.131936 -0.05296853  0.000000
+## [2,]  0.000000  0.00000000 -1.131936  0.000000  0.00000000 -1.131936
+##           [,7]        [,8]      [,9]     [,10]       [,11]     [,12]
+## [1,] -1.131936 -0.05296853  0.000000 -1.131936 -0.05296853  0.000000
+## [2,]  0.000000  0.00000000 -1.131936  0.000000  0.00000000 -1.131936
 ```
 And the really nice thing is we can update it by just passing the
 three unique species scores, which are repeated throughout the
 matrix.
 
 ```r
-as.matrix(update(t(Z), rnorm(nSpecies)))
+as.matrix(update(t(Z), rnorm(3)))
 ```
 
 ```
-## Error in as.matrix(update(t(Z), rnorm(nSpecies))): error in evaluating the argument 'x' in selecting a method for function 'as.matrix': Error in rnorm(nSpecies) : object 'nSpecies' not found
-## Calls: update -> update -> update.repSparse -> rnorm
+## Error in as.matrix(update(t(Z), rnorm(3))): error in evaluating the argument 'x' in selecting a method for function 'as.matrix': Error in update.repSparse(t(Z), rnorm(3)) : 
+##   newPars must have the same length as getInit(object), which in this case is 2
+## Calls: update -> update -> update.repSparse
 ```
 
 ```r
 image(Z)
 ```
 
-![plot of chunk unnamed-chunk-6](rmd/figure/unnamed-chunk-6-1.png) 
+![plot of chunk unnamed-chunk-6](rmd/figure/Repeated-sparse-matrices/unnamed-chunk-6-1.png) 
 
 #### Kronecker and Khatri-Rao products
