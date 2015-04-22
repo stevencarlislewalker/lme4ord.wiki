@@ -27,38 +27,5 @@ such machinery.
 
 ### Creating building-block matrices
 
-```{r}
-(X <- repSparse(rowInds = 1:3,
-                colInds = rep(1:2, c(2, 1)),
-                valInds = rep(1:2, c(1, 2)),
-                vals    = rnorm(2)))
-```
 
-### Expanding and combining building-block matrices
 
-#### Binding
-
-#### Repeated binding
-
-#### Expansive subsetting
-
-Begin with the matrix, `X`, of two axis scores (columns) over three
-species (rows).  We then imagine that this matrix of loadings scores
-is expanded over 4 sites, according to the following grouping factor.
-```{r}
-(fac <- factor(letters[rep(sample(3), 4)]))
-```
-We can then expand the axis score matrix over these sites.
-```{r}
-Z <- subset(X, as.integer(fac))
-as.matrix(t(Z))
-```
-And the really nice thing is we can update it by just passing the
-three unique species scores, which are repeated throughout the
-matrix.
-```{r}
-as.matrix(update(t(Z), rnorm(2)))
-image(Z)
-```
-
-#### Kronecker and Khatri-Rao products
