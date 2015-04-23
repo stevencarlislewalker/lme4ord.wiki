@@ -23,15 +23,4 @@ such machinery.
 
 ### Creating building-block matrices
 
-
-### Expanding and combining building-block matrices
-
-#### Binding
-
-#### Repeated binding
-
-#### Expansive subsetting
-
-
-
-#### Kronecker and Khatri-Rao products
+![plot of chunk unnamed-chunk-2](rmd/figure/Repeated-sparse-matrices/unnamed-chunk-2-1.png) ![plot of chunk unnamed-chunk-2](rmd/figure/Repeated-sparse-matrices/unnamed-chunk-2-2.png) ![plot of chunk unnamed-chunk-2](rmd/figure/Repeated-sparse-matrices/unnamed-chunk-2-3.png) ![plot of chunk unnamed-chunk-2](rmd/figure/Repeated-sparse-matrices/unnamed-chunk-2-4.png) ![plot of chunk unnamed-chunk-2](rmd/figure/Repeated-sparse-matrices/unnamed-chunk-2-5.png) ![plot of chunk unnamed-chunk-2](rmd/figure/Repeated-sparse-matrices/unnamed-chunk-2-6.png) 

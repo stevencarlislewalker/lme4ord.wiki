@@ -27,5 +27,17 @@ such machinery.
 
 ### Creating building-block matrices
 
-
-
+```{r, fig.width = 1.5, fig.height = 1.5, echo = FALSE}
+X <- repSparseIdent(5)
+image(X, plain = TRUE)
+X <- repSparseDiag(rnorm(5), 1:5)
+image(X, plain = TRUE)
+X <- repSparseTri(rnorm(5), rnorm(10))
+image(X, plain = TRUE)
+X <- repSparseSymm(rnorm(5), rnorm(10))
+image(X, plain = TRUE)
+X <- repSparseCompSymm(1, -0.2, 5)
+image(X, plain = TRUE)
+X <- repSparseOneOffDiag(1, -0.2, c(5, 2), 5)
+image(X, plain = TRUE)
+```
