@@ -53,4 +53,14 @@ Example           | Operation | Function
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/combine-9.png" border="0" alt="link"></a> | [Khatri-Rao product](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [kr] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
 
 
+### Updating repeated sparse matrices
+
+
+
+Operation | Function
+----------|---------
+[Update repSparse object](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [update](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+[Update sparseMatrix object](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [mkSparseTrans](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+[Reset initial parameters](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [setInit](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+
 
