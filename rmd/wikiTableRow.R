@@ -13,6 +13,6 @@ wikiTableRow <- function(link = "https://github.com/stevencarlislewalker/lme4ord
               func, "] (", link, page, ")", sep = ""), "\n")
 }
 
-wikiTableRow(file = "combine-1.png", name = "Block diagonal",
-             func = "rep(..., type = \"diag\")")
+wikiTableRow(file = "combine-2.png", name = "Column bind",
+             func = "rep(..., type = \"col\")")
 

@@ -43,5 +43,8 @@ Example           | Matrix | Constructor
 Example           | Operation | Function
 ------------------|-----------|---------
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/combine-1.png" border="0" alt="link"></a> | [Block diagonal](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [rep(..., type = "diag")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/combine-2.png" border="0" alt="link"></a> | [Row bind](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [rep(..., type = "row")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/combine-2.png" border="0" alt="link"></a> | [Column bind](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [rep(..., type = "col")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
+
 
 
