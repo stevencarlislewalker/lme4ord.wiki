@@ -13,6 +13,6 @@ wikiTableRow <- function(link = "https://github.com/stevencarlislewalker/lme4ord
               func, "] (", link, page, ")", sep = ""), "\n")
 }
 
-wikiTableRow(file = "create-3.png", name = "Repeated column bind",
-             func = "rep(..., type = \"col\")")
+wikiTableRow(file = "create-9.png", name = "Khatri-Rao product",
+             func = "kr")
 

@@ -49,7 +49,9 @@ Example           | Operation | Function
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/combine-4.png" border="0" alt="link"></a> | [Block diagonal bind](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [bind(..., type = "diag")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/combine-5.png" border="0" alt="link"></a> | [Row bind](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [bind(..., type = "row")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/combine-6.png" border="0" alt="link"></a> | [Column bind](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [bind(..., type = "col")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
-
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-7.png" border="0" alt="link"></a> | [Expansive subsetting](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [subset] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-8.png" border="0" alt="link"></a> | [Kronecker product](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [kron] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-9.png" border="0" alt="link"></a> | [Khatri-Rao product](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [kr] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
 
 
 
