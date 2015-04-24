@@ -25,6 +25,8 @@ such machinery.
 
 ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-1.png) ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-2.png) ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-3.png) ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-4.png) ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-5.png) ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-6.png) 
 
-Identity repeated sparse matrices <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img
-src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0"
-alt="Link to this page"></a>
+Matrix                              Link
+--------------------------------- | ------------------------------------------ 
+Identity repeated sparse matrices | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0" alt="Link to this page"></a> 
+
+
