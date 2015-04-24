@@ -92,7 +92,7 @@ Example           | Operation | Function
 
 ### Updating repeated sparse matrices
 
-```{r, update, include = FALSE, fig.width = 1.5, fig.height = 1.5}
+```{r, update, echo = FALSE, fig.width = 1.5, fig.height = 1.5}
 set.seed(1)
 X <- rRepSparse(3, 3, 2, 5)
 Y <- repSparseBlank(3, 1)

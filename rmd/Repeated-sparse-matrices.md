@@ -55,7 +55,7 @@ Example           | Operation | Function
 
 ### Updating repeated sparse matrices
 
-
+![plot of chunk update](rmd/figure/Repeated-sparse-matrices/update-1.png) 
 
 Operation | Function
 ----------|---------
