@@ -27,7 +27,7 @@ such machinery.
 
 ### Creating building-block matrices
 
-```{r, links, fig.width = 1.5, fig.height = 1.5, echo = FALSE, include = FALSE}
+```{r, links, fig.width = 1.5, fig.height = 1.5, echo = FALSE, include = FALSE, out.width = 1.5, out.height = 1.5}
 par(mar = rep(0, 4))
 ps <- list(layout.heights = list(top.padding = -3, bottom.padding = -1))
 X <- repSparseIdent(5)
@@ -46,7 +46,7 @@ image(X, plain = TRUE, par.settings = ps)
 
 Matrix            | Link
 ------------------|------
-Identity          | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><div style="width: 141px; height: 176px; overflow: hidden"><img src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0" alt="Link"></div></a> 
+Identity          | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0" alt="Link"></a> 
 Diagonal          | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-2.png" border="0" alt="Link"></a> 
 Triangular        | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-3.png" border="0" alt="Link"></a> 
 Symmetrical       | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-4.png" border="0" alt="Link"></a> 
