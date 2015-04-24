@@ -2,6 +2,9 @@
 library(lme4ord)
 figPath <- "rmd/figure/Repeated-sparse-matrices/"
 opts_chunk$set(fig.path = figPath)
+customPng = function(filename, width, height) {
+  png(filename, width = 72 * 1.5, height = 72 * 1.5)
+}
 ```
 
 ### Introduction
@@ -27,21 +30,19 @@ such machinery.
 
 ### Creating building-block matrices
 
-```{r, links, fig.width = 1.5, fig.height = 1.5, echo = FALSE, include = FALSE, out.width = 1.5, out.height = 1.5}
-par(mar = rep(0, 4))
-ps <- list(layout.heights = list(top.padding = -3, bottom.padding = -1))
+```{r, links, echo = FALSE, include = FALSE, fig.width = 1.5, fig.height = 1.5, out.width = 1/72, out.height = 1/72}
 X <- repSparseIdent(5)
-image(X, plain = TRUE, par.settings = ps)
+image(X, plain = TRUE)
 X <- repSparseDiag(rnorm(5), 1:5)
-image(X, plain = TRUE, par.settings = ps)
+image(X, plain = TRUE)
 X <- repSparseTri(rnorm(5), rnorm(10))
-image(X, plain = TRUE, par.settings = ps)
+image(X, plain = TRUE)
 X <- repSparseSymm(rnorm(5), rnorm(10))
-image(X, plain = TRUE, par.settings = ps)
+image(X, plain = TRUE)
 X <- repSparseCompSymm(1, -0.2, 5)
-image(X, plain = TRUE, par.settings = ps)
+image(X, plain = TRUE)
 X <- repSparseOneOffDiag(1, -0.2, c(5, 2), 5)
-image(X, plain = TRUE, par.settings = ps)
+image(X, plain = TRUE)
 ```
 
 Matrix            | Link
