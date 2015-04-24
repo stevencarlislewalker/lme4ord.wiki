@@ -27,7 +27,7 @@ such machinery.
 
 ### Creating building-block matrices
 
-```{r, fig.width = 1.5, fig.height = 1.5, echo = FALSE}
+```{r, links, fig.width = 1.5, fig.height = 1.5, echo = FALSE}
 X <- repSparseIdent(5)
 image(X, plain = TRUE)
 X <- repSparseDiag(rnorm(5), 1:5)
@@ -41,3 +41,5 @@ image(X, plain = TRUE)
 X <- repSparseOneOffDiag(1, -0.2, c(5, 2), 5)
 image(X, plain = TRUE)
 ```
+
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0" alt="Link to this page"></a> 

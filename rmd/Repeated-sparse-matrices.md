@@ -23,4 +23,6 @@ such machinery.
 
 ### Creating building-block matrices
 
-![plot of chunk unnamed-chunk-2](rmd/figure/Repeated-sparse-matrices/unnamed-chunk-2-1.png) ![plot of chunk unnamed-chunk-2](rmd/figure/Repeated-sparse-matrices/unnamed-chunk-2-2.png) ![plot of chunk unnamed-chunk-2](rmd/figure/Repeated-sparse-matrices/unnamed-chunk-2-3.png) ![plot of chunk unnamed-chunk-2](rmd/figure/Repeated-sparse-matrices/unnamed-chunk-2-4.png) ![plot of chunk unnamed-chunk-2](rmd/figure/Repeated-sparse-matrices/unnamed-chunk-2-5.png) ![plot of chunk unnamed-chunk-2](rmd/figure/Repeated-sparse-matrices/unnamed-chunk-2-6.png) 
+![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-1.png) ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-2.png) ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-3.png) ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-4.png) ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-5.png) ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-6.png) 
+
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0" alt="Link to this page"></a> 
