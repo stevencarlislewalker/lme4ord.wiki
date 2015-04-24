@@ -42,4 +42,6 @@ X <- repSparseOneOffDiag(1, -0.2, c(5, 2), 5)
 image(X, plain = TRUE)
 ```
 
-<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0" alt="Link to this page"></a> 
+Identity repeated sparse matrices <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img
+src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0"
+alt="Link to this page"></a>
