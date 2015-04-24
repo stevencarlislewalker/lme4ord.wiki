@@ -9,7 +9,7 @@ wikiTableRow <- function(link = "https://github.com/stevencarlislewalker/lme4ord
     .prt3 <- "border=\"0\" alt=\"link\"></a> | "
     cat(paste(.prt1, "\"", link, page, "\">",
               .prt2, "\"", path, file, "\" ",
-              .prt3, "[", name, "](", link, page, " | [",
+              .prt3, "[", name, "](", link, page, ") | [",
               func, "] (", link, page, ")", sep = ""), "\n")
 }
 
