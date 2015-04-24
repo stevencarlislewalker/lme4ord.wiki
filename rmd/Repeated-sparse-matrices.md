@@ -30,8 +30,6 @@ Matrix                              Link
 Identity repeated sparse matrices | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0" alt="Link to this page"></a> 
 
 
-Matrix | Link | cat
-----|------|----
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
+Matrix          | Link
+----------------|------
+Identity matrix | foo 
