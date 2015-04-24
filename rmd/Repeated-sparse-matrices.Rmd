@@ -28,27 +28,28 @@ such machinery.
 ### Creating building-block matrices
 
 ```{r, links, fig.width = 1.5, fig.height = 1.5, echo = FALSE, include = FALSE}
+par(mar = rep(0, 4))
 ps <- list(layout.heights = list(top.padding = -3, bottom.padding = -1))
 X <- repSparseIdent(5)
-image(X, plain = TRUE, par.settings)
+image(X, plain = TRUE, par.settings = ps)
 X <- repSparseDiag(rnorm(5), 1:5)
-image(X, plain = TRUE, par.settings)
+image(X, plain = TRUE, par.settings = ps)
 X <- repSparseTri(rnorm(5), rnorm(10))
-image(X, plain = TRUE, par.settings)
+image(X, plain = TRUE, par.settings = ps)
 X <- repSparseSymm(rnorm(5), rnorm(10))
-image(X, plain = TRUE, par.settings)
+image(X, plain = TRUE, par.settings = ps)
 X <- repSparseCompSymm(1, -0.2, 5)
-image(X, plain = TRUE, par.settings)
+image(X, plain = TRUE, par.settings = ps)
 X <- repSparseOneOffDiag(1, -0.2, c(5, 2), 5)
-image(X, plain = TRUE, par.settings)
+image(X, plain = TRUE, par.settings = ps)
 ```
 
 Matrix            | Link
 ------------------|------
-Identity          | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0" alt="Link to this page"></a> 
-Diagonal          | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-2.png" border="0" alt="Link to this page"></a> 
-Triangular        | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-3.png" border="0" alt="Link to this page"></a> 
-Symmetrical       | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-4.png" border="0" alt="Link to this page"></a> 
-Compound symmetry | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-5.png" border="0" alt="Link to this page"></a> 
-One off diagonal  | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-6.png" border="0" alt="Link to this page"></a> 
+Identity          | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0" alt="Link"></a> 
+Diagonal          | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-2.png" border="0" alt="Link"></a> 
+Triangular        | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-3.png" border="0" alt="Link"></a> 
+Symmetrical       | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-4.png" border="0" alt="Link"></a> 
+Compound symmetry | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-5.png" border="0" alt="Link"></a> 
+One off diagonal  | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-6.png" border="0" alt="Link"></a> 
 

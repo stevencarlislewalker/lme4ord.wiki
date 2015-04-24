@@ -23,13 +23,13 @@ values.
 ##  2 repeated values
 ## 
 ## repeated values:
-## [1]  1.505743 -1.542649
+## [1] 1.0597527 0.3363532
 ## 
 ## row, column, and value indices (with associated values):
 ##   rowInds colInds valInds      vals
-## 1       0       0       1  1.505743
-## 2       1       0       2 -1.542649
-## 3       2       1       2 -1.542649
+## 1       0       0       1 1.0597527
+## 2       1       0       2 0.3363532
+## 3       2       1       2 0.3363532
 ```
 
 ```r
@@ -39,9 +39,9 @@ as(X, "sparseMatrix")
 ```
 ## 3 x 2 sparse Matrix of class "dgCMatrix"
 ##                         
-## [1,]  1.505743  .       
-## [2,] -1.542649  .       
-## [3,]  .        -1.542649
+## [1,] 1.0597527 .        
+## [2,] 0.3363532 .        
+## [3,] .         0.3363532
 ```
 Here we see the difference between repeated sparse matrices and sparse
 matrices, as the former can have fewer unique values than nonzero
@@ -63,16 +63,16 @@ the following example shows.
 ##  2 parameters
 ## 
 ## repeated values:
-## [1] -0.2408050  0.7534733
+## [1] -1.242942 -0.399188
 ## 
 ## initial parameters:
-## [1]  1.505743 -1.542649
+## [1] 1.0597527 0.3363532
 ## 
 ## row, column, and value indices (with associated values):
-##   rowInds colInds valInds       vals
-## 1       0       0       1 -0.2408050
-## 2       1       0       2  0.7534733
-## 3       2       1       2  0.7534733
+##   rowInds colInds valInds      vals
+## 1       0       0       1 -1.242942
+## 2       1       0       2 -0.399188
+## 3       2       1       2 -0.399188
 ```
 
 ```r
@@ -81,9 +81,9 @@ as(Xup, "sparseMatrix")
 
 ```
 ## 3 x 2 sparse Matrix of class "dgCMatrix"
-##                          
-## [1,] -0.2408050 .        
-## [2,]  0.7534733 .        
-## [3,]  .         0.7534733
+##                         
+## [1,] -1.242942  .       
+## [2,] -0.399188  .       
+## [3,]  .        -0.399188
 ```
 
