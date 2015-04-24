@@ -2,6 +2,7 @@
 library(lme4ord)
 figPath <- "rmd/figure/repSparse/"
 opts_chunk$set(fig.path = figPath)
+set.seed(1)
 ```
 
 Building-block matrices are constructed using the `repSparse`

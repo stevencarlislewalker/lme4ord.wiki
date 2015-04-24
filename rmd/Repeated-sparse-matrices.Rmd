@@ -30,7 +30,8 @@ such machinery.
 
 ### Creating building-block matrices
 
-```{r, links, echo = FALSE, include = FALSE, fig.width = 1.5, fig.height = 1.5, out.width = 1/72, out.height = 1/72}
+```{r, links, echo = FALSE, include = FALSE, fig.width = 1.5, fig.height = 1.5}
+set.seed(1)
 X <- repSparseIdent(5)
 image(X, plain = TRUE)
 X <- repSparseDiag(rnorm(5), 1:5)

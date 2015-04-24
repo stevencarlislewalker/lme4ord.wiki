@@ -2,6 +2,7 @@
 library(lme4ord)
 figPath <- "rmd/figure/subset/"
 opts_chunk$set(fig.path = figPath)
+set.seed(1)
 ```
 
 Begin with the matrix, `X`, of two axis scores (columns) over three
