@@ -23,7 +23,7 @@ such machinery.
 
 ### Creating building-block matrices
 
-![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-1.png) ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-2.png) ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-3.png) ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-4.png) ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-5.png) ![plot of chunk links](rmd/figure/Repeated-sparse-matrices/links-6.png) 
+
 
 Matrix            | Link
 ------------------|------
@@ -33,3 +33,4 @@ Triangular        | <a href="https://github.com/stevencarlislewalker/lme4ord/wik
 Symmetrical       | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-4.png" border="0" alt="Link to this page"></a> 
 Compound symmetry | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-5.png" border="0" alt="Link to this page"></a> 
 One off diagonal  | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-6.png" border="0" alt="Link to this page"></a> 
+

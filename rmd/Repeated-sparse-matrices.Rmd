@@ -27,7 +27,7 @@ such machinery.
 
 ### Creating building-block matrices
 
-```{r, links, fig.width = 1.5, fig.height = 1.5, echo = FALSE}
+```{r, links, fig.width = 1.5, fig.height = 1.5, echo = FALSE, include = FALSE}
 X <- repSparseIdent(5)
 image(X, plain = TRUE)
 X <- repSparseDiag(rnorm(5), 1:5)
@@ -50,3 +50,4 @@ Triangular        | <a href="https://github.com/stevencarlislewalker/lme4ord/wik
 Symmetrical       | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-4.png" border="0" alt="Link to this page"></a> 
 Compound symmetry | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-5.png" border="0" alt="Link to this page"></a> 
 One off diagonal  | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-6.png" border="0" alt="Link to this page"></a> 
+
