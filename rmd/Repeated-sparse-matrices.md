@@ -27,7 +27,7 @@ such machinery.
 
 Image             | Matrix | Constructor
 ------------------|--------|-------------
-<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0" alt="Link"></a> | [Identity](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseIdent (https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0" alt="Link"></a> | [Identity](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseIdent] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
 
 
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img
