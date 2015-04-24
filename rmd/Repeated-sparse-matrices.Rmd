@@ -66,12 +66,13 @@ Example           | Matrix | Constructor
 set.seed(1)
 X <- repSparse(c(1, 2, 1, 2), c(1, 1, 2, 2), 1:4, rnorm(4))
 Y <- repSparse(c(1, 2, 1), c(1, 1, 2), 1:3, rnorm(3))
+Z <- repSparse(c(1, 2), c(1, 2), 1:2, rnorm(2))
 image(rep(X, 3, type = "diag"), plain = TRUE)
 image(rep(X, 3, type = "row"), plain = TRUE)
 image(rep(X, 3, type = "col"), plain = TRUE)
-image(bind(X, Y, type = "diag"), plain = TRUE)
-image(bind(X, Y, type = "row"), plain = TRUE)
-image(bind(X, Y, type = "col"), plain = TRUE)
+image(bind(X, Y, Z, type = "diag"), plain = TRUE)
+image(bind(X, Y, Z, type = "row"), plain = TRUE)
+image(bind(X, Y, Z, type = "col"), plain = TRUE)
 ```
 
 Example           | Operation | Function
