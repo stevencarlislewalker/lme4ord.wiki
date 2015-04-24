@@ -27,7 +27,7 @@ such machinery.
 
 Matrix            | Link
 ------------------|------
-Identity          | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0" alt="Link"></a> 
+Identity          | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><div style="width: 141px; height: 176px; overflow: hidden"><img src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0" alt="Link"></div></a> 
 Diagonal          | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-2.png" border="0" alt="Link"></a> 
 Triangular        | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-3.png" border="0" alt="Link"></a> 
 Symmetrical       | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-4.png" border="0" alt="Link"></a> 
