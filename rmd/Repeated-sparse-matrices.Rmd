@@ -28,18 +28,19 @@ such machinery.
 ### Creating building-block matrices
 
 ```{r, links, fig.width = 1.5, fig.height = 1.5, echo = FALSE, include = FALSE}
+ps <- list(layout.heights = list(top.padding = -3, bottom.padding = -1))
 X <- repSparseIdent(5)
-image(X, plain = TRUE)
+image(X, plain = TRUE, par.settings)
 X <- repSparseDiag(rnorm(5), 1:5)
-image(X, plain = TRUE)
+image(X, plain = TRUE, par.settings)
 X <- repSparseTri(rnorm(5), rnorm(10))
-image(X, plain = TRUE)
+image(X, plain = TRUE, par.settings)
 X <- repSparseSymm(rnorm(5), rnorm(10))
-image(X, plain = TRUE)
+image(X, plain = TRUE, par.settings)
 X <- repSparseCompSymm(1, -0.2, 5)
-image(X, plain = TRUE)
+image(X, plain = TRUE, par.settings)
 X <- repSparseOneOffDiag(1, -0.2, c(5, 2), 5)
-image(X, plain = TRUE)
+image(X, plain = TRUE, par.settings)
 ```
 
 Matrix            | Link
