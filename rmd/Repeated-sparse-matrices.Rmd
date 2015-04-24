@@ -28,9 +28,9 @@ exploiting the building-block property of mixed-model matrices.  The
 `repSparse` objects in the `lme4ord` package is an attempt to develop
 such machinery.
 
-### Creating building-block matrices
+### Creating repeated sparse matrices
 
-```{r, links, echo = FALSE, include = FALSE, fig.width = 1.5, fig.height = 1.5}
+```{r, create, echo = FALSE, include = FALSE, fig.width = 1.5, fig.height = 1.5}
 set.seed(1)
 X <- repSparseIdent(5)
 image(X, plain = TRUE)
@@ -49,9 +49,21 @@ image(X, plain = TRUE)
 
 Example           | Matrix | Constructor
 ------------------|--------|-------------
-<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0" alt="Link"></a> | [Identity](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseIdent] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
-<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-2.png" border="0" alt="Link"></a> | [Diagonal](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseDiag](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
-<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-3.png" border="0" alt="Link"></a> | [Triangular](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseTri](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
-<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-4.png" border="0" alt="Link"></a> | [Symmetrical](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseSymm](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
-<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-5.png" border="0" alt="Link"></a> | [Compound symmetry](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseCompSymm](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
-<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-6.png" border="0" alt="Link"></a> | [One off diagonal](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseOneOffDiag](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-1.png" border="0" alt="Link"></a> | [Identity](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseIdent] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-2.png" border="0" alt="Link"></a> | [Diagonal](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseDiag](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-3.png" border="0" alt="Link"></a> | [Triangular](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseTri](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-4.png" border="0" alt="Link"></a> | [Symmetrical](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseSymm](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-5.png" border="0" alt="Link"></a> | [Compound symmetry](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseCompSymm](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-6.png" border="0" alt="Link"></a> | [One off diagonal](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseOneOffDiag](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+
+
+### Combining repeated sparse matrices
+
+```{r, combine, echo = FALSE, include = FALSE, fig.width = 1.5, fig.height = 1.5}
+X <- repSparseTri(c(1, 1), -0.2)
+image(rep(X, 3, type = "diag"), plain = TRUE)
+```
+
+Example           | Operation | Function
+------------------|-----------|---------
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/combine-1.png" border="0" alt="link"></a> | [Block diagonal](https://github.com/stevencarlislewalker/lme4ord/wiki/rep | [rep(..., type = "diag")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
