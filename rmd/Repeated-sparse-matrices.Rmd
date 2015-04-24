@@ -51,7 +51,7 @@ image(X, plain = TRUE)
 
 Example           | Matrix | Constructor
 ------------------|--------|-------------
-<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-1.png" border="0" alt="link"></a> | [Unstructured](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparse] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-1.png" border="0" alt="link"></a> | [General](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparse] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-2.png" border="0" alt="Link"></a> | [Identity](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseIdent] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-3.png" border="0" alt="Link"></a> | [Diagonal](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseDiag](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-4.png" border="0" alt="Link"></a> | [Triangular](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseTri](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
@@ -65,16 +65,24 @@ Example           | Matrix | Constructor
 ```{r, combine, echo = FALSE, include = FALSE, fig.width = 1.5, fig.height = 1.5}
 set.seed(1)
 X <- repSparse(c(1, 2, 1, 2), c(1, 1, 2, 2), 1:4, rnorm(4))
+Y <- repSparse(c(1, 2, 1), c(1, 1, 2), 1:3, rnorm(3))
 image(rep(X, 3, type = "diag"), plain = TRUE)
 image(rep(X, 3, type = "row"), plain = TRUE)
 image(rep(X, 3, type = "col"), plain = TRUE)
+image(bind(X, Y, type = "diag"), plain = TRUE)
+image(bind(X, Y, type = "row"), plain = TRUE)
+image(bind(X, Y, type = "col"), plain = TRUE)
 ```
 
 Example           | Operation | Function
 ------------------|-----------|---------
-<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/combine-1.png" border="0" alt="link"></a> | [Block diagonal](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [rep(..., type = "diag")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
-<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/combine-2.png" border="0" alt="link"></a> | [Row bind](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [rep(..., type = "row")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
-<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/combine-2.png" border="0" alt="link"></a> | [Column bind](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [rep(..., type = "col")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-1.png" border="0" alt="link"></a> | [Repeated block diagonal](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [rep(..., type = "diag")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-2.png" border="0" alt="link"></a> | [Repeated row bind](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [rep(..., type = "row")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-3.png" border="0" alt="link"></a> | [Repeated column bind](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [rep(..., type = "col")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-4.png" border="0" alt="link"></a> | [Block diagonal bind](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [bind(..., type = "diag")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-5.png" border="0" alt="link"></a> | [Row bind](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [bind(..., type = "row")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/create-6.png" border="0" alt="link"></a> | [Column bind](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [bind(..., type = "col")] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep) 
+
 
 
 
