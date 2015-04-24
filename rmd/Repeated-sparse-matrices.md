@@ -32,4 +32,4 @@ Identity repeated sparse matrices | <a href="https://github.com/stevencarlislewa
 
 Matrix          | Link
 ----------------|------
-Identity matrix | foo 
+Identity matrix | <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/links-1.png" border="0" alt="Link to this page"></a> 
