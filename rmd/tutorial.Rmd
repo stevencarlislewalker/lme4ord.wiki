@@ -1,0 +1,32 @@
+```{r, echo = FALSE, message = FALSE}
+library(lme4ord)
+library(gridExtra)
+figPath <- "rmd/figure/tutorial/"
+opts_chunk$set(fig.path = figPath)
+customPng = function(filename, width, height) {
+  png(filename, width = 72 * 1.5, height = 72 * 1.5)
+}
+```
+
+In this tutorial we will generate repeated sparse matrices for
+specifying a mixed model, simulate from this model, and fit the model
+to the simulated data.
+
+### Matrix building
+
+We simulate a sample of an ecological commuity consisting of `n = 10`
+sites and `m = 50` species, and at each site `p = 2` environmental
+variables are measured.
+
+```{r, model dimensions}
+n <- 10; m <- 50; p <- 2
+```
+
+The environmental variables are stored in a matrix `X`, given as
+follows.
+
+```{r, environment}
+X <- rRepSparse(n, p, n * p, n * p)
+as.matrix(X, sparse = TRUE)
+```
+
