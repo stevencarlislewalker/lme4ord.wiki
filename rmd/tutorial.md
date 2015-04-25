@@ -21,12 +21,11 @@ follows.
 
 ```r
 X <- rRepSparse(n, p, n * p, n * p)
-as.matrix(X, sparse = TRUE)
+as.matrix(X)
 ```
 
 ```
-## 10 x 2 sparse Matrix of class "dgCMatrix"
-##                             
+##             [,1]        [,2]
 ##  [1,]  1.0857694 -0.64947165
 ##  [2,] -0.4527840  0.04672617
 ##  [3,]  0.7267507  1.75790309
@@ -37,5 +36,32 @@ as.matrix(X, sparse = TRUE)
 ##  [8,] -0.5428883  0.56074609
 ##  [9,] -0.4295131 -0.23570656
 ## [10,] -0.2793463  0.99216037
+```
+
+The average effect over all of the species of each of these variables
+is stored in `beta`.
+
+
+```r
+(beta <- rnorm(p))
+```
+
+```
+## [1] -1.563782  1.156537
+```
+
+However, there is random variation around this mean with the following
+covariance matrix.
+
+
+```r
+bSigma <- repSparseSymm(c(1, 0.5), -0.5)
+as.matrix(chol(bSigma))
+```
+
+```
+##      [,1] [,2]
+## [1,]    1 -0.5
+## [2,]    0  0.5
 ```
 

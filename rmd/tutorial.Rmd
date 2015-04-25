@@ -27,6 +27,21 @@ follows.
 
 ```{r, environment}
 X <- rRepSparse(n, p, n * p, n * p)
-as.matrix(X, sparse = TRUE)
+as.matrix(X)
+```
+
+The average effect over all of the species of each of these variables
+is stored in `beta`.
+
+```{r, mean environment effect}
+(beta <- rnorm(p))
+```
+
+However, there is random variation around this mean with the following
+covariance matrix.
+
+```{r, covariance of the environment effect}
+bSigma <- repSparseSymm(c(1, 0.5), -0.5)
+as.matrix(chol(bSigma))
 ```
 
