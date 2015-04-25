@@ -1,5 +1,6 @@
 ```{r, echo = FALSE, message = FALSE}
 library(lme4ord)
+library(gridExtra)
 figPath <- "rmd/figure/Repeated-sparse-matrices/"
 opts_chunk$set(fig.path = figPath)
 customPng = function(filename, width, height) {
@@ -62,6 +63,7 @@ Example           | Matrix | Constructor
 ### Combining repeated sparse matrices
 
 ```{r, combine, echo = FALSE, include = FALSE, fig.width = 1.5, fig.height = 1.5}
+library(lme4ord)
 set.seed(1)
 X <- repSparse(c(1, 2, 1, 2), c(1, 1, 2, 2), 1:4, rnorm(4))
 Y <- repSparse(c(1, 2, 1), c(1, 1, 2), 1:3, rnorm(3))
@@ -92,11 +94,20 @@ Example           | Operation | Function
 
 ### Updating repeated sparse matrices
 
-```{r, update, echo = FALSE, fig.width = 1.5, fig.height = 1.5}
+```{r, update, echo = FALSE, fig.width = 6, fig.height = 2}
 set.seed(1)
-X <- rRepSparse(3, 3, 2, 5)
-Y <- repSparseBlank(3, 1)
-image(bind(X, Y, update(X, rnorm(2)), type = "col"), plain = TRUE)
+X <- rep(repSparseTri(c(1.5, 1), -0.01), 3, type = "diag")
+arrowGrob <- linesGrob(y = unit(rep(0.5, 2), "npc"),
+                       arrow = arrow(),
+                       gp = gpar(lwd = 3))
+updateGrob <- textGrob(label = "update",
+                       y = unit(0.58, "npc"),
+                       gp = gpar(cex = 2))
+updateArrowGrob <- grobTree(arrowGrob, updateGrob)
+grid.arrange(image(X, plain = TRUE),
+             updateArrowGrob,
+             image(update(X, c(1, 2, -0.5)), plain = TRUE),
+             ncol = 3)
 ```
 
 Operation | Function
