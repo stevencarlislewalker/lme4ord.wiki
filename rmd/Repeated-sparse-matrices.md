@@ -40,7 +40,7 @@ Example | Operation | Function
 
 Operation | Function
 ----------|---------
-[Update repSparse object](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [update](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
-[Update sparseMatrix object](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [mkSparseTrans](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
-[Reset initial parameters](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [setInit](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+[Update repSparse object](https://github.com/stevencarlislewalker/lme4ord/wiki/update) | [update](https://github.com/stevencarlislewalker/lme4ord/wiki/update)
+[Update sparseMatrix object](https://github.com/stevencarlislewalker/lme4ord/wiki/mkSparseTrans) | [mkSparseTrans](https://github.com/stevencarlislewalker/lme4ord/wiki/mkSparseTrans)
+[Reset initial parameters](https://github.com/stevencarlislewalker/lme4ord/wiki/setInit) | [setInit](https://github.com/stevencarlislewalker/lme4ord/wiki/setInit)
 
