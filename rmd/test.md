@@ -33,3 +33,14 @@ Example | Operation | Function
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/subsetExample.png" border="0" alt="link"></a> | [Expansive subsetting](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [subset] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/kronExample.png" border="0" alt="link"></a> | [Kronecker product](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [kron] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/krExample.png" border="0" alt="link"></a> | [Khatri-Rao product](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [kr] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+
+### Updating repeated sparse matrices
+
+![plot of chunk update](rmd/figure/Repeated-sparse-matrices/update-1.png) 
+
+Operation | Function
+----------|---------
+[Update repSparse object](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [update](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+[Update sparseMatrix object](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [mkSparseTrans](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+[Reset initial parameters](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [setInit](https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+
