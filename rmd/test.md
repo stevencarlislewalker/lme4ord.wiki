@@ -19,6 +19,9 @@ Example | Matrix | Constructor
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/xConstVarChol.png" border="0" alt="link"></a> | [Constant variance Cholesky](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseConstVarChol] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/xCorMatChol.png" border="0" alt="link"></a> | [Correlation matrix Cholesky](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseCorMatChol] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/xVarWithCovariate.png" border="0" alt="link"></a> | [Structured covariance matrix](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [repSparseVarWithCovariate] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
+
+### Combining repeated sparse matrices
+
 Example | Operation | Function
 ------- | --------- | --------
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/rep"><img src="rmd/figure/Repeated-sparse-matrices/bindDiag.png" border="0" alt="link"></a> | [Repeated block diagonal bind](https://github.com/stevencarlislewalker/lme4ord/wiki/rep) | [rep(..., type = diag)] (https://github.com/stevencarlislewalker/lme4ord/wiki/rep)
