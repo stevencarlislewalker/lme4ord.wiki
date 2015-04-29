@@ -7,11 +7,18 @@ wikiTableRow <- function(link = "https://github.com/stevencarlislewalker/lme4ord
     .prt1 <- "<a href="
     .prt2 <- "<img src="
     .prt3 <- "border=\"0\" alt=\"link\"></a> | "
-    cat(paste(.prt1, "\"", link, page, "\">",
-              .prt2, "\"", path, file, "\" ",
-              .prt3, "[", name, "](", link, page, ") | [",
-              func, "] (", link, page, ")", sep = ""), "\n")
+    ans <- paste(.prt1, "\"", link, page, "\">",
+                 .prt2, "\"", path, file, "\" ",
+                 .prt3, "[", name, "](", link, page, ") | [",
+                 func, "] (", link, page, ")", sep = "")
+    return(ans)
 }
+
+
+
+
+if(FALSE) {
+specialNames <- source("~/Documents/lme4git/lme4ord.wiki/rmd/findSpecials.R")$value
 
 fileCreate <- paste("create-", 1:7, ".png", sep = "")
 fileCombine <- paste("combine-", 1:9, ".png", sep = "")
@@ -36,4 +43,4 @@ nameCombine <- c(paste(rep(c("Repeated ", ""), each = 3),
 trash <- mapply(wikiTableRow, file = fileCreate, name = nameCreate, func = funcCreate)
 trash <- mapply(wikiTableRow, file = fileCombine, name = nameCombine, func = funcCombine)
 
-
+}
