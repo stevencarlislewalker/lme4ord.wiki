@@ -1,0 +1,8 @@
+![plot of chunk update](rmd/figure/Repeated-sparse-matrices/update.png) 
+
+Operation | Function
+----------|---------
+[Update repSparse object](https://github.com/stevencarlislewalker/lme4ord/wiki/update) | [update](https://github.com/stevencarlislewalker/lme4ord/wiki/update)
+[Update sparseMatrix object](https://github.com/stevencarlislewalker/lme4ord/wiki/mkSparseTrans) | [mkSparseTrans](https://github.com/stevencarlislewalker/lme4ord/wiki/mkSparseTrans)
+[Reset initial parameters](https://github.com/stevencarlislewalker/lme4ord/wiki/setInit) | [setInit](https://github.com/stevencarlislewalker/lme4ord/wiki/setInit)
+
