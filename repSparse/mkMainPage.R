@@ -1,4 +1,4 @@
-setwd("~/Documents/lme4git/lme4ord.wiki/rmd/")
+setwd("~/Documents/lme4git/lme4ord.wiki/repSparse/")
 
 prelim <- readLines(".prelim")
 intro <- readLines(".intro")

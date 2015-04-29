@@ -1,6 +1,6 @@
 wikiTableRow <- function(link = "https://github.com/stevencarlislewalker/lme4ord/wiki/",
                          page = "rep",
-                         path = "rmd/figure/Repeated-sparse-matrices/",
+                         path = "repSparse/figure/Repeated-sparse-matrices/",
                          file = "links-1.png",
                          name = "Identity",
                          func = "repSparseIdent") {
@@ -18,7 +18,7 @@ wikiTableRow <- function(link = "https://github.com/stevencarlislewalker/lme4ord
 
 
 if(FALSE) {
-specialNames <- source("~/Documents/lme4git/lme4ord.wiki/rmd/findSpecials.R")$value
+specialNames <- source("~/Documents/lme4git/lme4ord.wiki/repSparse/findSpecials.R")$value
 
 fileCreate <- paste("create-", 1:7, ".png", sep = "")
 fileCombine <- paste("combine-", 1:9, ".png", sep = "")
