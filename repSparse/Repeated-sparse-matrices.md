@@ -1,6 +1,48 @@
 ### Introduction
 
-Many contemporary mixed models and latent variable models involve large matrices, which at each iteration of an optimization algorithm need to (1) have their values updated and (2) be involved in matrix algebra.  Fortunately these large matrices have structure that can be exploited for developing better fitting algorithms.  The first type of structure is that these matrices are constructed by applying a small number of simple operations on relatively small building-block matrices.  This basis in build-block matrices makes it simpler to update mixed model matrices.  The second type of structure is that these mixed model matrices are often sparse, in that they contain a relatively large number of zeros.  This sparsity allows for more efficient matrix operations involved in the fitting proceedure.  There is quite alot of machinery in the `Matrix` package for exploiting sparcity, and this machinery is used in mixed-model packages such as `lme4`, which `lme4ord` is based on.  There is less machinery for exploiting the building-block property of mixed-model matrices.  The `repSparse` objects in the `lme4ord` package is an attempt to develop such machinery.
+Many contemporary mixed models and latent variable models involve
+large matrices.  The `repSparse` class of matrix objects have five key
+properties that are particularly useful when working with such models.
+
+##### Sparse
+
+Many matrices in mixed models contain large numbers of zeros.  The
+zeros arise b/c...  This sparcity must be exploited to maintain
+scalable model-fitting algorithms.  The `Matrix` package for `R`
+implements well-tested matrix tools for exploiting sparcity, and so
+`repSparse` objects are designed to work well with the `Matrix`
+packge.
+
+##### Repetitive
+
+Matrices in mixed models are also highly repetitive.  They are often
+composed of many repetitions of the same building block matrices.
+`repSparse` objects keep track of this repetitive structure, which
+makes large objects easier to understand and work with.
+
+##### Parameterizable
+
+Even when matrix elements are not directly repeated, they tend to be
+functions of low dimensional parameter vectors.  For example, an
+entire high-dimensional covariance matrix for an auto-regressive
+process is computable from just two parameters.  `repSparse` objects
+keep track of these parameters and transformation functions, which
+makes it easier to build model-fitting functions.
+
+##### Combinable
+
+The repetitive and parameterized structure of mixed model matrices
+often arises from combining a relatively small number of
+building-block matrices into one large and sparse matrix.  `repSparse`
+facilitate such a construction scheme.
+
+##### Updatable
+
+Mixed-model fitting algorithms often require the values of matrix
+elements to be iteratively updated.  Because the repeated non-zero
+values and low-dimensional parameter vectors are tracked in
+`repSparse` objects, such updating is easy to implement.
+
 
 ### Creating repeated sparse matrices
 
@@ -17,6 +59,7 @@ Example | Matrix | Constructor
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/Constant variance Cholesky"><img src="repSparse/figure/Repeated-sparse-matrices/xConstVarChol.png" border="0" alt="link"></a> | [Constant variance Cholesky](https://github.com/stevencarlislewalker/lme4ord/wiki/Constant variance Cholesky) | [repSparseConstVarChol] (https://github.com/stevencarlislewalker/lme4ord/wiki/Constant variance Cholesky)
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/Correlation matrix Cholesky"><img src="repSparse/figure/Repeated-sparse-matrices/xCorMatChol.png" border="0" alt="link"></a> | [Correlation matrix Cholesky](https://github.com/stevencarlislewalker/lme4ord/wiki/Correlation matrix Cholesky) | [repSparseCorMatChol] (https://github.com/stevencarlislewalker/lme4ord/wiki/Correlation matrix Cholesky)
 <a href="https://github.com/stevencarlislewalker/lme4ord/wiki/Structured covariance matrix"><img src="repSparse/figure/Repeated-sparse-matrices/xVarWithCovariate.png" border="0" alt="link"></a> | [Structured covariance matrix](https://github.com/stevencarlislewalker/lme4ord/wiki/Structured covariance matrix) | [repSparseVarWithCovariate] (https://github.com/stevencarlislewalker/lme4ord/wiki/Structured covariance matrix)
+<a href="https://github.com/stevencarlislewalker/lme4ord/wiki/Exponential distance Cholesky"><img src="repSparse/figure/Repeated-sparse-matrices/xExpChol.png" border="0" alt="link"></a> | [Exponential distance Cholesky](https://github.com/stevencarlislewalker/lme4ord/wiki/Exponential distance Cholesky) | [repSparseExpChol] (https://github.com/stevencarlislewalker/lme4ord/wiki/Exponential distance Cholesky)
 
 ### Combining repeated sparse matrices
 
