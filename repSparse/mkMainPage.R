@@ -91,11 +91,11 @@ grid.arrange(image(X, plain = TRUE),
 dev.off()
 
 overallTitle <- c("### ",
-                  "Sparse, ",
-                  "repetitive, ",
-                  "parameterizable, ",
-                  "combinable, ",
-                  "and updatable ",
+                  "_Sparse_, ",
+                  "_repetitive_, ",
+                  "_parameterizable_, ",
+                  "_combinable_, ",
+                  "and _updatable_ ",
                   "matrices for mixed models\n")
 
 writeLines(c(paste(overallTitle, collapse = ""),
