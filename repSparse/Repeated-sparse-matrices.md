@@ -1,4 +1,4 @@
-### Introduction
+### Sparse, repetitive, parameterizable, combinable, and updatable matrices for mixed models
 
 Many contemporary mixed models and latent variable models involve
 large matrices.  The `repSparse` class of matrix objects have five key

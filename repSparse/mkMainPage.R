@@ -90,7 +90,15 @@ grid.arrange(image(X, plain = TRUE),
              ncol = 3)
 dev.off()
 
-writeLines(c("### Introduction\n",
+overallTitle <- c("### ",
+                  "Sparse, ",
+                  "repetitive, ",
+                  "parameterizable, ",
+                  "combinable, ",
+                  "and updatable ",
+                  "matrices for mixed models\n")
+
+writeLines(c(paste(overallTitle, collapse = ""),
              intro,
              "\n### Creating repeated sparse matrices\n",
              "Example | Matrix | Constructor",
